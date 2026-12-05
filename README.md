@@ -7,6 +7,7 @@ Code is tested with Python 3.13.2 (using uv) on Win11. Developed with VSCode.
 ## Days
 
 Day 1: Counting items and finding most/least common.  (Done on 4-Dec)
+Day 2: Sort of modulo-like, and again counting.  (Done on 4-Dec)
 
 
 ## See previous work at:
@@ -22,4 +23,5 @@ Day 1: Counting items and finding most/least common.  (Done on 4-Dec)
 * https://github.com/jborlik/AdventOfCode2022
 * https://github.com/jborlik/AdventOfCode2023
 * https://github.com/jborlik/AdventOfCode2024
+* https://github.com/jborlik/AdventOfCode2025
 
